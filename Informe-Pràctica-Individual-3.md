@@ -11,7 +11,8 @@ setTimeout(() => {
     for (var i = 0; i < this.items.length; i++) {
 	    this.current_card.push({done: false, texture: back});
     }
-},**4000**); **TEMPS D'EXPOSICIÓ DE LES CARTES**
+},**4000**); 
+**TEMPS D'EXPOSICIÓ DE LES CARTES**
 
 switch(options_data.dificulty){
 > case "easy":
