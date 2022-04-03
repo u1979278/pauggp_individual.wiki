@@ -16,17 +16,17 @@ setTimeout(() => {
 **TEMPS D'EXPOSICIÓ DE LES CARTES**
 
 switch(options_data.dificulty){
-> case "easy":
-> > **return 100 - this.bad_clicks;**
-> > break;
-> case "normal":
-> > **return 100 - this.bad_clicks * 10;**
-> > break;
-> case "hard":
-> > **return 100 - this.bad_clicks * 20;**
-> > break;
-> default:
-> > return 100 - this.bad_clicks * 20;
+case "easy":
+**return 100 - this.bad_clicks;**
+break;
+case "normal":
+**return 100 - this.bad_clicks * 10;**
+break;
+case "hard":
+**return 100 - this.bad_clicks * 20;**
+break;
+default:
+return 100 - this.bad_clicks * 20;
 };
 
 **FER QUE ELS ERRORS RESTIN MÉS O MENYS**
